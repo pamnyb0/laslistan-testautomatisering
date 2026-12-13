@@ -26,12 +26,12 @@ På macOS/Linux används `python3 -m venv .venv` och `.venv/bin/python` för öv
 | Pytest: integrationstest | Samspel mellan BookStore och FavoriteBooks | 7 |
 | Behave + Playwright | Katalog, formulär, favoriter, statistik, navigering och omladdning | 35 scenarier |
 
-Pytest testar Pythonlogiken. Behave beskriver användarflöden i Gherkin och Playwright kontrollerar dem i Chromium (headless). Page Objects samlar locators och återanvändbara metoder. Scenariomallar testar olika indata och navigeringsvägar. Varje scenario har en egen webbläsarkontext.
+Jag använder Pytest för att testa Pythonkoden och Behave och Playwright för att testa webbsidan. Med Page Objects kan jag återanvända kod. Scenariomallar gör att jag kan testa flera olika fall med samma scenario. Varje scenario börjar med en ny webbläsarsession.
 
-[STORIES.md](STORIES.md) kopplar kraven till feature-filerna. [ANSWERS.md](ANSWERS.md) innehåller teorisvaren.
+I [STORIES.md](STORIES.md) finns mina user stories och i [ANSWERS.md](ANSWERS.md) finns svaren på teorifrågorna.
 
 ## CI
 
-[GitHub Actions](.github/workflows/tests.yml) kör båda testsviterna vid push och pull request till `main`. Tester kan även startas manuellt.
+[GitHub Actions](.github/workflows/tests.yml) kör alla tester automatiskt när jag pushar till `main`. Testerna körs även vid pull requests till `main` och kan startas manuellt.
 
 Källor: [Läslistans källkod](https://github.com/tap-vt26-testautomatisering/exam) och [kursens Playwright/BDD-exempel](https://github.com/tap-vt26-testautomatisering/08_playwright_bdd).
